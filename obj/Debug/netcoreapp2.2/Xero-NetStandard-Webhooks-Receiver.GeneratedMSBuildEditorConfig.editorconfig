@@ -1,0 +1,8 @@
+is_global = true
+build_property.RootNamespace = Xero_NetStandard_Webhooks_Receiver
+build_property.ProjectDir = C:\Dev\Bolla\Xero-NetStandard-Webhooks-Receiver\Xero-NetStandard-Webhooks-Receiver\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.CsWinRTUseWindowsUIXamlProjections = false
+build_property.EffectiveAnalysisLevelStyle = 
+build_property.EnableCodeStyleSeverity = 
